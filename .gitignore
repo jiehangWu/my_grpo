@@ -1,0 +1,17 @@
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+
+# Harbor job outputs (trajectories, container logs)
+jobs/
+
+# Training outputs: keep only the metric logs, not checkpoints
+runs/**
+!runs/*/
+!runs/*/log.jsonl
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
